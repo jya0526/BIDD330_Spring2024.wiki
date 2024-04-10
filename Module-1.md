@@ -24,8 +24,10 @@ _Figure 2: Note all the relationships between the tables._
 Besides tracking our model, we can also make changes such as adding new tables or establishing new relationships. In this case, we established relationships between the various tables. The 1-* represents a one-to-many relationship between the tables. We also made a separate table for housing custom project measures for use in the report view.  
 ### Table View
 Table view is where we view all the rows of data from each table. 
- 
-Figure 3: Snippet of the view for the DimDate Table
+![image](https://github.com/jya0526/BIDD330_Spring2024/assets/126039551/71eacc4b-83a2-41f8-82c3-629c026904af)
+
+_Figure 3: Snippet of the view for the DimDate Table_
+
 Like Microsoft Pivot Tables, we can view each individual row of data and organize/filter them based on specific criteria. In this case, we mainly cleaned up the formatting for some columns such as “TheDate” for ease of viewing. 
 
 PowerBI Application Link:
