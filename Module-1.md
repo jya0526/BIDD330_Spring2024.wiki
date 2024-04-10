@@ -9,7 +9,10 @@ The purpose of this write-up is to document my use of Power BI for this week’s
 
 ### The Report View
 The Report View is responsible for viewing and creating reports from data organized by databases. 
- 
+
+![image](https://github.com/jya0526/BIDD330_Spring2024/assets/126039551/57b4aac9-47b7-4b01-a2e3-9427389391a9)
+
+
 Figure 1: Snippet of the report view used for HW1. Note the various measures to the right-most side.
 Here, we can create graphs, cards, and other interactive visualizations that depict various statistics. In this case, we have a donut chart depicting various measures for unemployment, covid cases, what state/country they occurred in, etc. In addition, we have both regular and “slicer” cards for depicting other datapoints not shown on the donut chart. Regular cards are used to showcase miscellaneous datapoints such as the number of distinct states and countries. Slicer cards meanwhile are used to filter datapoints in a graph based on specified criteria. The slicer cards in this case are the ones with dropdown menus to the left that filter our data by country, state, and/or date range. 
 
