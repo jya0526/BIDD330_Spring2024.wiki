@@ -1,7 +1,11 @@
 Jacob Ahn
+
 April 16, 2024
+
 BIDD 330
+
 Assignment 02
+
 
 The Power of BI: An Overview of Assignment 2
 
